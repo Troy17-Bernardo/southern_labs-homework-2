@@ -1,0 +1,13 @@
+BEGIN
+
+  INPUT : Pin
+
+  IF (Pin is Correct)
+    DISPLAY("Access Granted!")
+
+  ELSE
+    DISPLAY("Access Denied")
+
+ENDIF
+
+END
